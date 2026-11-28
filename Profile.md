@@ -6,5 +6,5 @@ Fullname&Nickname
 
 - Omboon
 
-![Profile Image](IMG_0484.JPG)
+![Profile Image](img/IMG_0484.JPG)
 

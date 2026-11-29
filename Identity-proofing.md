@@ -46,5 +46,5 @@
   - ผู้ให้บริการบางรายขอเอกสารยืนยันตัวตนเพิ่มก่อนปลดล็อกสิทธิ์หรือเพิ่มวงเงิน เพื่อลดการใช้บัญชีปลอมโจมตี
 
 ## แหล่งอ้างอิง
-[CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary)
-[NIST Glossary](https://csrc.nist.gov/glossary/term/identity_proofing)
+- [CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary)
+- [NIST Glossary](https://csrc.nist.gov/glossary/term/identity_proofing)

@@ -2,4 +2,4 @@
 Name: อภิวิชญ์ สว่างวงศ์
 Student ID: 6730250291
 
-![Card](img/)
+![Card](img/StegCard.png)
